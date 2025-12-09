@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <!--
+      
+   Home page of the JMJ Manufacturing website
+   Author: jacob etheredge
+   Date:   11/17/25
+   
+   
+   Filename: JMJ_Base.html
+   -->
+   
+   <title>JMJ Manufacturing</title>
+   <meta charset="utf-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1" />
+   <link href="JMJ_reset.css" rel="stylesheet" />
+   <!--<link href="JMJ_styles1.css" rel="stylesheet" />  -->
+   <link href="JMJ_core.css" rel="stylesheet" />
+   
+</head>
+
+<body>
+<div class="container">
+   <header class="header">
+	<div class="headerContent">
+      <a href="JMJ_home.html" class="logo">
+		<img class="logoImg" src="JMJ_logo.png" alt="JMJ Manufacturing" />
+	  </a>
+      <nav class="navigation">
+         <ul class="mainmenu">
+			
+            <li><a href="index.html" class="navLink">Home</a></li>
+            <li><a href="JMJ_services.html" class="navLink">Services Catalogue</a></li>
+			<li><a href="JMJ_quote.html" class="navLink">Get a Quote</a></li>
+			<li><a href="JMJ_reviews.html" class="navLink">Reviews</a></li>
+			<li><a href="JMJ_compInfo.html" class="navLink">Our Story</a></li>
+         </ul>
+      </nav>
+	 </div>
+   </header>
+   
+   <!-- -->
+   
+   <head>
+    <style>
+        main {
+            padding-top: 30px; 
+            padding-bottom: 50px; 
+        }
+        
+        .intro, .news {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+        }
+
+        .introParagraph, .aboutPrinting, .newsArticle {
+            text-align: center;
+            width: 100%;
+        }
+
+        .contentBox { 
+            display: inline-block;
+            text-align: left; 
+            max-width: 800px;
+            padding: 30px; 
+            margin-bottom: 30px;
+            background-color: #f4f4f4; 
+            border-radius: 8px;
+        }
+        
+        .newsHeader {
+            font-size: 2.5em;
+            font-weight: bold;
+            text-align: center; 
+            margin-bottom: 20px; 
+            margin-top: 30px;
+        }
+
+        .printHead {
+            font-weight: bold;
+        }
+
+        .contentBox p, .contentBox cite {
+            font-size: 1.1em; 
+            line-height: 1.6; 
+            margin-bottom: 1.2em;
+        }
+        
+        .contentBox p:last-child {
+            margin-bottom: 0;
+        }
+
+        .newsSummary {
+            font-size: 1.2em;
+            font-weight: bold;
+            cursor: pointer;
+            padding-bottom: 5px;
+        }
+
+        .imgHolder {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            column-gap: 25px;
+            padding-top: 10px;
+            padding-bottom: 50px;
+        }
+
+        .bodyImg{
+            width: 350px;
+            height: 300px;
+            box-shadow: rgb(51, 51, 51) 5px 0px 15px,
+            rgb(51, 51, 51) -5px 0px 15px;
+        }
+
+        @media only screen and (max-width: 930px) {
+            .bodyImg{
+                width: 250px;
+                height: 200px;
+            }
+        }
+
+        @media only screen and (max-width: 600px) {
+            .imgHolder{
+                display: none;
+            }
+        }
+        
+    </style>
+</head>
+
+<main>
+	<section class="intro">
+		<article class="introParagraph">
+            <div class="contentBox">
+				<p><cite><strong>JMJ Manufaturing is here for all your 3D printing needs.</strong></cite></p>
+				<p>
+				From the first prototype to end term manufacturing, JMJ has your 3D printing needs covered. We offers industry-leading 3D printing online services. Whether you need prototypes or production parts, we can make them on demand. We are your one-stop shop for accurate, precise, custom 3D-printed parts at an affordable price. Upload your 3D CAD file to get a 3D printing quote and lead time. We print everything from single prototypes to thousands of production-grade parts.
+				</p>
+			</div>
+		</article> 	
+
+		<article class="aboutPrinting">
+            <div class="contentBox">
+                <header class="printHead printHeadStrong">What is 3D Printing?</header>
+                <p>
+                3D printing is an additive manufacturing process that creates a three-dimensional object from a digital file by adding material layer by layer. It is used to produce a wide range of physical objects, from small prototypes to large-scale components, by depositing, joining, or solidifying materials like plastic, resin, or metal under computer control.
+                </p>
+			</div>
+		</article>	
+	</section>
+    
+        <div class="imgHolder">
+        <img class="bodyImg" src="FDM2.jpg" alt="" />
+        <img class="bodyImg" src="3D1.png" alt="" />
+        </div>
+
+	<section class="news">
+	<header class="newsHeader">News</header>
+    
+		<article class="newsArticle">
+            <div class="contentBox">
+			    <details class="newsDetails">
+				    <summary class="newsSummary">New Service Alert! Metallisation 12/1/2025</summary>
+				    <p>JMJ is happy to announce we'll be adding metallisation to our services offered. We’re partnering with Kymera International and the Metallisation team to bring their ground breaking thermal Spray technology to the USA.</p>
+				    <p>What is Metallisation? Metallization is the process of applying a thin layer of metal to a non-metallic or metallic surface to improve its properties or appearance. It is used in microchip manufacturing to create conductive pathways and in industrial applications to add protective or decorative coatings to various materials, such as plastic and steel.</p>
+				    <cite>Look forward to this new service coming Q1 2026</cite>
+			    </details>
+            </div>
+		</article>
+		
+		<article class="newsArticle">
+            <div class="contentBox">
+			    <details class="newsDetails">
+				    <summary class="newsSummary">New Service Alert! Silicone 3d Printing 11/3/2025</summary>
+				    <p>JMJ is expanding the services we offer! We’ve partnered with Prusa and Filament2 to bring you Silicone 3D Printing. A whole new range of printables are now at our, and your, fingertips. From custom molds to durable industrial parts, silicone 3D printing has you covered.</p>
+				    <p>The best part is that it's available NOW! We’ve been working with Prusa to get everything set up so that we could give you this awesome surprise right after they announce it. You can check out more here, from the official Prusa3D <a href="https://youtu.be/Ugew7tXiU38?si=WZzL2bQAb8B5oGjT">youtube channel.</a></p>
+			    </details>
+            </div>
+		</article>
+	   
+	   <article class="newsArticle">
+            <div class="contentBox">
+			    <details class="newsDetails">
+				    <summary class="newsSummary">Happy Holidays from the JMJ Team! 10/12/2025</summary>
+				    <p>With the holidays rapidly approaching, JMJ is busy as ever. Every year around this time we see a jump in orders, leading to longer production turnaround times. To help maintain the quality of our work while still giving our team time to spend with their families, we will be cutting off 2025 orders on 11/22 at 11:59pm Central Time. If you have any work you would like done with us completed before the new year, you'll need to get your order in before the cutoff date.</p>
+				    <p>We know this can cause inconveniences to you, but we hope that you give our team the time they need to get your projects done to a high standard in a timely manner. </p>
+				    <cite>Thanks for another great year! - JMJ Management </cite>
+			    </details>
+            </div>
+		</article>
+		
+	</section>
+</main>
+   
+   <!-- -->
+   
+   <footer class="footer">
+	
+		
+	<a href="https://youtu.be/08AzSgyUxFo?si=yhSazZediu2PeeHZ">Facebook</a></li>
+		&#8226
+	<a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"> Twitter/X</a></li>
+		</br>	
+	
+      <p>JMJ Manufacturing &#8226; 1145 W Wilson Ave, Chicago, IL 60640</p> 
+	  <p>This is a school project. All images belong to their respecitve copyright holders<p>
+   </footer>
+</div>   
+</body>
+</html>
